@@ -546,6 +546,7 @@ footer .content {
 }
 footer .content .logo {
   flex: 0 0 25%;
+  padding: 0 30px;
 }
 @media (max-width: 1024px) {
   footer .content .logo {
@@ -639,7 +640,7 @@ header {
   top: 0;
   left: 0;
   width: 100%;
-  padding: 50px 30px;
+  padding: 20px 30px;
   z-index: 7;
 }
 @media (max-width: 500px) {
@@ -654,6 +655,12 @@ header .logo {
 }
 header .logo img {
   margin: auto;
+  max-width: 88px;
+}
+@media (max-width: 500px) {
+  header .logo img {
+    max-width: 55px;
+  }
 }
 header .menuBtn {
   width: 48px;
@@ -827,13 +834,21 @@ menu .content .list .active {
 }
 
 .homeAbout {
-  background-image: url("../img/homeAbout.jpg");
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
   position: relative;
-  background-repeat: no-repeat;
   z-index: 3;
+}
+.homeAbout .treen {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+.homeAbout .treen video {
+  width: 100vw;
+  height: 100vh;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
 }
 .homeAbout .homeAboutInfo {
   position: absolute;
@@ -843,7 +858,6 @@ menu .content .list .active {
   opacity: 0;
   filter: blur(6px);
   transition: opacity 0.8s ease, filter 0.8s;
-  pointer-events: none; /* 避免被隱藏層擋住 */
 }
 .homeAbout .homeAboutInfo .article {
   display: flex;
@@ -876,6 +890,7 @@ menu .content .list .active {
   font-family: "Noto Serif TC", serif;
   font-size: 26px;
   margin-bottom: 16px;
+  margin: 45px 0 20px;
 }
 @media (max-width: 500px) {
   .homeAbout .homeAboutInfo .article .art h1 {
@@ -885,7 +900,7 @@ menu .content .list .active {
 .homeAbout .homeAboutInfo .article .art h2 {
   font-family: "Noto Serif TC", serif;
   font-size: 26px;
-  margin-bottom: 16px;
+  margin: 45px 0 20px;
 }
 @media (max-width: 500px) {
   .homeAbout .homeAboutInfo .article .art h2 {
@@ -917,6 +932,7 @@ menu .content .list .active {
   left: 0;
   opacity: 1;
   filter: blur(0px);
+  z-index: 99;
 }
 .homeAbout .pictureRow {
   display: flex;
@@ -930,6 +946,39 @@ menu .content .list .active {
 }
 .homeAbout .pictureRow .pictureL {
   flex: 0 0 50%;
+  position: relative;
+}
+.homeAbout .pictureRow .pictureL .pictureRowTitle {
+  position: absolute;
+  pointer-events: none;
+  top: -190px;
+  left: 15%;
+  width: 100%;
+  height: 100%;
+  font-size: 72px;
+  font-family: "Marcellus", serif;
+  z-index: 3;
+  color: hsla(0, 0%, 100%, 0.7);
+  line-height: 1.2;
+  margin: 0;
+}
+@media (max-width: 1280px) {
+  .homeAbout .pictureRow .pictureL .pictureRowTitle {
+    display: none;
+  }
+}
+.homeAbout .pictureRow .pictureL .pictureRowTitle p {
+  font-size: 16px;
+  padding-top: 30px;
+}
+.homeAbout .pictureRow .pictureL .pictureRowTitle p span {
+  width: 30px;
+  background-color: #c71444;
+  height: 1px;
+  display: inline-block;
+  margin-right: 15px;
+  position: relative;
+  top: -5px;
 }
 @media (max-width: 1280px) {
   .homeAbout .pictureRow .pictureL {
@@ -1023,7 +1072,7 @@ menu .content .list .active {
 }
 @media (max-width: 500px) {
   .homeNews .enTitle article p {
-    font-size: 38px;
+    font-size: 32px;
   }
 }
 .homeNews .enTitle article .art {
@@ -1031,6 +1080,7 @@ menu .content .list .active {
   color: #212121;
   font-weight: 600;
   margin-top: 15px;
+  margin-bottom: 48px;
 }
 .homeNews .enTitle article .art span {
   display: inline-block;
@@ -1204,7 +1254,7 @@ menu .content .list .active {
   display: none;
 }
 .homeNews .homeNewsSlick .slick-dots .slick-active {
-  background-color: #E50012;
+  background-color: #333;
 }
 .homeNews .homeNewsSlick .fig img {
   aspect-ratio: 735/421;
@@ -1221,12 +1271,17 @@ menu .content .list .active {
   font-size: 24px;
   font-weight: 600;
   margin-bottom: 12px;
-  color: #E50012;
+  color: #333;
   display: -webkit-box;
   -webkit-line-clamp: 1;
   -webkit-box-orient: vertical;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+@media (max-width: 500px) {
+  .homeNews .homeNewsSlick .title {
+    font-size: 20px;
+  }
 }
 .homeNews .homeNewsSlick .description {
   font-size: 16px;
@@ -1316,6 +1371,11 @@ menu .content .list .active {
 @media (max-width: 768px) {
   .homeCase .homeCaseSlick .section .content {
     max-width: 72%;
+  }
+}
+@media (max-width: 500px) {
+  .homeCase .homeCaseSlick .section .content {
+    max-width: 85%;
   }
 }
 .homeCase .homeCaseSlick .section .content .homeMore a {
@@ -1448,6 +1508,7 @@ menu .content .list .active {
     height: initial;
     max-height: initial;
     padding: 60px 30px;
+    margin-bottom: 0;
   }
 }
 .homeContact .content .homeMore {
@@ -1505,7 +1566,7 @@ menu .content .list .active {
 .homeHistory {
   position: relative;
   width: 100%;
-  height: 100vh;
+  height: calc(100vh + 60px);
   background: url("../img/homeHistoryImg.jpg") repeat-x center center;
   background-size: auto 100%;
   overflow: hidden;
@@ -1523,13 +1584,23 @@ menu .content .list .active {
 }
 .homeHistory figure {
   position: absolute;
-  top: 0;
+  top: 60px;
   left: 0;
   display: flex;
 }
 @media (max-width: 1024px) {
   .homeHistory figure {
     padding-top: 50px;
+  }
+}
+@media (max-width: 500px) {
+  .homeHistory figure {
+    padding-top: 0;
+  }
+}
+@media (max-width: 500px) {
+  .homeHistory figure {
+    top: 30px;
   }
 }
 .homeHistory figure img {
@@ -1640,6 +1711,26 @@ menu .content .list .active {
   }
 }
 
+.mobileHide {
+  display: none;
+  text-align: center;
+  background-color: #35453f;
+  color: #fff;
+  padding: 10px;
+  position: relative;
+}
+@media (max-width: 500px) {
+  .mobileHide {
+    display: block;
+    margin-bottom: 30px;
+  }
+}
+.mobileHide i {
+  position: absolute;
+  right: 10px;
+  top: 15px;
+}
+
 nav {
   text-align: center;
   padding-bottom: 80px;
@@ -1651,8 +1742,12 @@ nav {
 }
 @media (max-width: 650px) {
   nav {
-    display: flex;
-    flex-wrap: wrap;
+    display: block;
+  }
+}
+@media (max-width: 500px) {
+  nav {
+    display: none;
   }
 }
 nav a {
@@ -1669,18 +1764,37 @@ nav a {
     line-height: 1;
   }
 }
+@media (max-width: 500px) {
+  nav a {
+    display: block;
+    border: solid 1px #757575;
+    margin: 0;
+    padding: 15px;
+    margin-top: -1px;
+  }
+}
 nav a:hover {
-  color: #e50012;
+  color: #35453f;
 }
 nav .active {
-  color: #e50012;
+  color: #35453f;
 }
 nav a:last-child {
   border: none;
 }
+@media (max-width: 500px) {
+  nav a:last-child {
+    border: solid 1px #757575;
+  }
+}
 @media (max-width: 650px) {
   nav a:nth-child(2n) {
     border: none;
+  }
+}
+@media (max-width: 500px) {
+  nav a:nth-child(2n) {
+    border: solid 1px #757575;
   }
 }
 
@@ -1690,7 +1804,7 @@ nav a:last-child {
 }
 .aboutContent .date {
   font-size: 16px;
-  color: #e50012;
+  color: #35453f;
   font-weight: 400;
   font-family: "Noto Serif", serif;
 }
@@ -1721,11 +1835,11 @@ nav a:last-child {
   }
 }
 .contact .data .logo {
-  text-align: center;
+  text-align: left;
   margin-bottom: 15px;
 }
 .contact .data .logo img {
-  margin: auto;
+  max-width: 150px;
 }
 .contact .data section {
   padding: 10px 0;
@@ -1741,7 +1855,7 @@ nav a:last-child {
   flex: 0 0 80px;
   font-size: 18px;
   font-family: "Noto Serif", serif;
-  color: #e50012;
+  color: #35453f;
 }
 @media (max-width: 500px) {
   .contact .data section span {
@@ -1774,7 +1888,7 @@ nav a:last-child {
   flex: 0 0 50%;
   padding-left: 60px;
   padding-right: 0;
-  border-left: solid 1px #e50012;
+  border-left: solid 1px #35453f;
   position: relative;
 }
 @media (max-width: 1024px) {
@@ -1796,7 +1910,7 @@ nav a:last-child {
   height: 220px;
   left: 0;
   top: 0;
-  background-color: #e50012;
+  background-color: #35453f;
 }
 @media (max-width: 500px) {
   .contact .form::after {
@@ -1861,14 +1975,14 @@ nav a:last-child {
 }
 .contact .form .sendRow a {
   display: inline-block;
-  border: solid 1px #e50012;
+  border: solid 1px #35453f;
   padding: 15px 55px;
   margin-top: 15px;
   position: relative;
   overflow: hidden;
 }
 .contact .form .sendRow a span {
-  color: #e50012;
+  color: #35453f;
   position: relative;
   z-index: 6;
 }
@@ -1879,7 +1993,7 @@ nav a:last-child {
   height: 100%;
   top: 0;
   left: -100%;
-  background-color: #e50012;
+  background-color: #35453f;
   transition: 0.5s left ease;
 }
 .contact .form .sendRow a:hover span {
@@ -1935,7 +2049,7 @@ nav a:last-child {
 }
 .caseContent .row .col .title {
   font-size: 24px;
-  color: #e50012;
+  color: #35453f;
   font-weight: 500;
   padding: 5px 0;
 }
@@ -1992,7 +2106,7 @@ nav a:last-child {
 }
 .newsContent .row .col .title {
   font-size: 24px;
-  color: #e50012;
+  color: #35453f;
   font-weight: 500;
   padding: 5px 0;
 }
@@ -2018,10 +2132,14 @@ nav a:last-child {
   margin: 0 10px;
   font-family: "Noto Serif", serif;
 }
+.pageRow span i, .pageRow a i {
+  position: relative;
+  top: 3px;
+}
 .pageRow span {
   font-weight: bold;
-  color: #e50012;
-  border-bottom: solid 1px #e50012;
+  color: #35453f;
+  border-bottom: solid 1px #35453f;
 }
 .pageRow img {
   max-width: 24px;
@@ -2067,7 +2185,7 @@ nav a:last-child {
 .itemInfo .info .art .title span {
   font-size: 30px;
   font-weight: 500;
-  color: #e50012;
+  color: #35453f;
 }
 .itemInfo .info .art .title span strong {
   font-size: 16px;
@@ -2082,7 +2200,7 @@ nav a:last-child {
   }
 }
 .itemInfo .info .art .title span a {
-  color: #e50012;
+  color: #35453f;
 }
 @media (max-width: 500px) {
   .itemInfo .info .art .title span a {
@@ -2098,7 +2216,7 @@ nav a:last-child {
   padding: 7.5px 0;
 }
 .itemInfo .info .art .add i, .itemInfo .info .art .tel i {
-  color: #e50012;
+  color: #35453f;
   padding-right: 10px;
 }
 .itemInfo .info .art p {
@@ -2143,11 +2261,11 @@ nav a:last-child {
   margin: auto;
 }
 .showImg .rePage a {
-  border: solid 1px #e50012;
+  border: solid 1px #35453f;
   border-radius: 3rem;
 }
 .showImg .rePage a span {
-  color: #e50012;
+  color: #35453f;
 }
 .showImg .rePage a::after {
   content: "";
@@ -2156,7 +2274,7 @@ nav a:last-child {
   height: 100%;
   top: 0;
   left: -100%;
-  background-color: #e50012;
+  background-color: #35453f;
   transition: 0.5s left ease;
 }
 .showImg .rePage a:hover span {
@@ -2242,14 +2360,14 @@ nav a:last-child {
 }
 .progress .checkRow .sendRow a {
   display: inline-block;
-  border: solid 1px #e50012;
+  border: solid 1px #35453f;
   padding: 15px 55px;
   margin-top: 15px;
   position: relative;
   overflow: hidden;
 }
 .progress .checkRow .sendRow a span {
-  color: #e50012;
+  color: #35453f;
   position: relative;
   z-index: 6;
 }
@@ -2260,7 +2378,7 @@ nav a:last-child {
   height: 100%;
   top: 0;
   left: -100%;
-  background-color: #e50012;
+  background-color: #35453f;
   transition: 0.5s left ease;
 }
 .progress .checkRow .sendRow a:hover span {
@@ -2414,7 +2532,7 @@ nav a:last-child {
 .progress-item .title {
   text-align: center;
   font-size: 30px;
-  color: #e50012;
+  color: #35453f;
   font-family: "Noto Serif", serif;
   font-weight: 700;
   margin-bottom: 30px;
@@ -2482,7 +2600,7 @@ nav a:last-child {
 .newsItem .newsItemTitle {
   font-size: 24px;
   margin: 30px 0;
-  color: #e50012;
+  color: #35453f;
   font-weight: 600;
 }
 .newsItem .sendRow {
@@ -2496,17 +2614,17 @@ nav a:last-child {
 }
 .newsItem .sendRow a {
   display: inline-block;
-  border: solid 1px #e50012;
+  border: solid 1px #35453f;
   padding: 15px 55px;
   margin-top: 15px;
   position: relative;
   overflow: hidden;
-  color: #e50012;
+  color: #35453f;
 }
 .newsItem .sendRow a span {
   position: relative;
   z-index: 2;
-  color: #e50012;
+  color: #35453f;
 }
 .newsItem .sendRow a::after {
   content: "";
@@ -2515,7 +2633,7 @@ nav a:last-child {
   height: 100%;
   top: 0;
   left: -100%;
-  background-color: #e50012;
+  background-color: #35453f;
   transition: 0.5s left ease;
 }
 .newsItem .sendRow a:hover span {

@@ -77,6 +77,23 @@
         }
     }
 }
+.mobileHide{
+    display: none;
+    text-align: center;
+    background-color: #35453f;
+    color: #fff;
+    padding: 10px;
+    position: relative;
+    @include xs{
+        display: block;
+        margin-bottom: 30px;
+    }
+    i{
+        position: absolute;
+        right: 10px;
+        top: 15px;
+    }
+}
 nav{
     text-align: center;
     padding-bottom: 80px;
@@ -84,8 +101,10 @@ nav{
         padding-bottom: 40px;
     }
     @include md-650{
-        display: flex;
-        flex-wrap: wrap;
+        display: block;
+    }    
+    @include xs{
+        display: none;
     }
     a{
         padding: 0 16px;
@@ -98,19 +117,32 @@ nav{
             margin: 16px 0;
             line-height: 1;
         }
+        @include xs{
+            display: block;
+            border: solid 1px #757575;
+            margin:0;
+            padding: 15px;
+            margin-top: -1px;
+        }
         &:hover{
-            color: #e50012;
+            color: #35453f;
         }
     }
     .active{
-         color: #e50012;
+         color: #35453f;
     }
     a:last-child{
         border: none;
+        @include xs{
+            border: solid 1px #757575;
+        }
     }
     a:nth-child(2n){
         @include md-650{
             border: none;
+        }
+        @include xs{
+            border: solid 1px #757575;
         }
     }
 }
@@ -119,7 +151,7 @@ nav{
     margin: auto;
     .date{
         font-size: 16px;
-        color: #e50012;
+        color: #35453f;
         font-weight: 400;
         font-family: $serif;
     }
@@ -146,10 +178,11 @@ nav{
            padding: 0;    
         }
         .logo{
-            text-align: center;
+            text-align: left;
             margin-bottom: 15px;
             img{
-                margin: auto;
+                // margin: auto;
+                max-width: 150px;
             }
         }
         section{
@@ -163,7 +196,7 @@ nav{
                 flex: 0 0 80px;
                 font-size: 18px;
                 font-family: $serif;
-                color: #e50012;
+                color: #35453f;
                 @include xs{
                      font-size: 16px;
                       flex: 0 0 55px;
@@ -192,7 +225,7 @@ nav{
         flex: 0 0 50%;
         padding-left: 60px;
         padding-right: 0;
-        border-left: solid 1px #e50012;
+        border-left: solid 1px #35453f;
         position: relative;
         @include xl{
            flex: 0 0 100%;
@@ -209,7 +242,7 @@ nav{
             height: 220px;
             left: 0;
             top: 0;
-            background-color: #e50012;
+            background-color: #35453f;
             @include xs{
                 display: none;;
             }
@@ -263,13 +296,13 @@ nav{
             padding: 20px 0;
             a{                
                 display: inline-block;
-                border: solid 1px #e50012;
+                border: solid 1px #35453f;
                 padding: 15px 55px;
                 margin-top: 15px;
                 position: relative;
                 overflow: hidden;
                 span{
-                    color: #e50012;
+                    color: #35453f;
                     position: relative;
                     z-index: 6;
                 }
@@ -280,7 +313,7 @@ nav{
                     height: 100%;
                     top: 0;
                     left: -100%;
-                    background-color: #e50012;
+                    background-color: #35453f;
                     transition: 0.5s left ease;
                 }
                 &:hover{
@@ -333,7 +366,7 @@ nav{
             }
             .title{
                 font-size: 24px;
-                color: #e50012;
+                color: #35453f;
                 font-weight: 500;
                 padding: 5px 0;
             }
@@ -384,7 +417,7 @@ nav{
             }
             .title{
                 font-size: 24px;
-                color: #e50012;
+                color: #35453f;
                 font-weight: 500;
                 padding: 5px 0;
             }
@@ -410,11 +443,15 @@ nav{
         padding: 0 6px;
         margin:0 10px;
         font-family: $serif;
+        i{
+            position: relative;
+            top: 3px;
+        }
     }
     span{
         font-weight: bold;
-        color: #e50012;
-        border-bottom: solid 1px #e50012;
+        color: #35453f;
+        border-bottom: solid 1px #35453f;
     }
     img{
         max-width: 24px;
@@ -450,7 +487,7 @@ nav{
                 span{
                     font-size: 30px;
                     font-weight: 500;
-                    color: #e50012;
+                    color: #35453f;
                     
                     strong{
                         font-size: 16px;
@@ -463,7 +500,7 @@ nav{
                         }
                     }
                     a{
-                        color: #e50012;
+                        color: #35453f;
                         @include xs{
                             position: absolute;
                             right: 0;
@@ -478,7 +515,7 @@ nav{
             .add,.tel{
                 padding: 7.5px 0;
                 i{
-                    color: #e50012;
+                    color: #35453f;
                     padding-right: 10px;
                 }
             }
@@ -520,10 +557,10 @@ nav{
     }
     .rePage{
         a{
-            border: solid 1px #e50012;
+            border: solid 1px #35453f;
             border-radius: 3rem;
             span{
-                color: #e50012;
+                color: #35453f;
             }
             &::after{
                 content:"";
@@ -532,7 +569,7 @@ nav{
                 height: 100%;
                 top: 0;
                 left: -100%;
-                background-color: #e50012;
+                background-color: #35453f;
                 transition: 0.5s left ease;
             }
             &:hover{
@@ -607,13 +644,13 @@ nav{
             padding: 20px 0;
             a{                
                 display: inline-block;
-                border: solid 1px #e50012;
+                border: solid 1px #35453f;
                 padding: 15px 55px;
                 margin-top: 15px;
                 position: relative;
                 overflow: hidden;
                 span{
-                    color: #e50012;
+                    color: #35453f;
                     position: relative;
                     z-index: 6;
                 }
@@ -624,7 +661,7 @@ nav{
                     height: 100%;
                     top: 0;
                     left: -100%;
-                    background-color: #e50012;
+                    background-color: #35453f;
                     transition: 0.5s left ease;
                 }
                 &:hover{
@@ -760,7 +797,7 @@ nav{
     .title{
         text-align: center;
         font-size: 30px;
-        color: #e50012;
+        color: #35453f;
         font-family: $serif;
         font-weight: 700;
         margin-bottom: 30px;
@@ -826,7 +863,7 @@ nav{
     .newsItemTitle{
         font-size: 24px;
         margin: 30px 0;
-        color: #e50012;
+        color: #35453f;
         font-weight: 600;
     }
     .sendRow {
@@ -837,16 +874,16 @@ nav{
         }
         a{
             display: inline-block;
-            border: solid 1px #e50012;
+            border: solid 1px #35453f;
             padding: 15px 55px;
             margin-top: 15px;
             position: relative;
             overflow: hidden;
-            color: #e50012;
+            color: #35453f;
             span{
                 position: relative;
                 z-index: 2;
-                color: #e50012;
+                color: #35453f;
             }
             &::after {
                 content: "";
@@ -855,7 +892,7 @@ nav{
                 height: 100%;
                 top: 0;
                 left: -100%;
-                background-color: #e50012;
+                background-color: #35453f;
                 transition: .5s left ease;
             }
             &:hover{

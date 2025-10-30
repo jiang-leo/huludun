@@ -14,7 +14,7 @@
     <div class="main">
         <div class="container">
             <div class="progress-item">
-                <div class="title">瑞晟開發建設<p>工程進度</p></div>
+                <div class="title">??開發建設<p>工程進度</p></div>
                 <div class="row">
                     <?php for($i=0;$i<3;$i++){?>
                     <div class="col">
@@ -47,13 +47,13 @@
                     <?php };?>
                 </div>
                 <div class="pageRow">
-                    <a href=""><img src="dist/img/pagePrev.svg" alt="" title=""></a>
+                    <a href=""><i class="bi bi-arrow-left"></i></a>
                     <span>1</span>
                     <a href="" title="第2頁">2</a>
                     <a href="" title="第3頁">3</a>
                     <a href="" title="第4頁">4</a>
                     <a href="" title="第5頁">5</a>
-                    <a href=""><img src="dist/img/pageNext.svg" alt="" title=""></a>
+                    <a href=""><i class="bi bi-arrow-right"></i></a>
                 </div>
             </div>
         </div>

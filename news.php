@@ -23,9 +23,10 @@
     </div> 
     <div class="main">
         <div class="container">
+            <div class="mobileHide"><span>全部</span> <i class="bi bi-caret-down-fill"></i></div>
             <nav>
                 <?php foreach ($titles as $key => $name): ?>
-                    <a href="case.php?id=<?php echo $key; ?>"
+                    <a href="news.php?id=<?php echo $key; ?>"
                         <?php if ($id === $key) echo 'class="active"'; ?>>
                         <?php echo htmlspecialchars($name); ?>
                     </a>
@@ -71,13 +72,13 @@
                 </div>
             </div>
             <div class="pageRow">
-                <a href=""><img src="dist/img/pagePrev.svg" alt="" title=""></a>
+                <a href=""><i class="bi bi-arrow-left"></i></a>
                 <span>1</span>
                 <a href="" title="第2頁">2</a>
                 <a href="" title="第3頁">3</a>
                 <a href="" title="第4頁">4</a>
                 <a href="" title="第5頁">5</a>
-                <a href=""><img src="dist/img/pageNext.svg" alt="" title=""></a>
+                <a href=""><i class="bi bi-arrow-right"></i></a>
             </div>
         </div>
     </div>

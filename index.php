@@ -58,6 +58,9 @@
         <video title="" src="dist/img/video.mp4" muted playsinline autoplay loop id="video"> </video>
     </div>
     <div class="homeAbout">
+        <div class="treen">
+            <video autoplay muted loop src="dist/img/treen.mp4"></video>
+        </div>
         <div class="homeAboutInfo infoActive">
             <div class="article">
                 <div class="art">
@@ -74,7 +77,7 @@
                     </p>
                 </div>
                 <div class="homeMore">
-                    <a href="about.php">View More <div class="icon"><img src="dist/img/arrowRight.svg" alt="" title=""></div></a>
+                    <a href="about.php">About Us <div class="icon"><img src="dist/img/arrowRight.svg" alt="" title=""></div></a>
                 </div>
             </div>
         </div>
@@ -94,7 +97,7 @@
                     </p>
                 </div>
                 <div class="homeMore">
-                    <a href="about.php">View More <div class="icon"><img src="dist/img/arrowRight.svg" alt="" title=""></div></a>
+                    <a href="about.php">About Us <div class="icon"><img src="dist/img/arrowRight.svg" alt="" title=""></div></a>
                 </div>
             </div>
         </div>
@@ -114,12 +117,19 @@
                     </p>
                 </div>
                 <div class="homeMore">
-                    <a href="about.php">View More <div class="icon"><img src="dist/img/arrowRight.svg" alt="" title=""></div></a>
+                    <a href="about.php">About Us <div class="icon"><img src="dist/img/arrowRight.svg" alt="" title=""></div></a>
                 </div>
             </div>
         </div>
         <div class="pictureRow">
             <div class="pictureL">
+                <div class="pictureRowTitle">
+                    <div class="art">
+                        Hu Lu Dun<br>
+                        Concept
+                    </div>
+                    <p><span></span>葫蘆墩理念</p>
+                </div>
                 <div><img src="dist/img/homeAbout1.png" alt="" title=""></div>
                 <div><img src="dist/img/homeAbout2.png" alt="" title=""></div>
                 <div><img src="dist/img/homeAbout3.png" alt="" title=""></div>
@@ -179,17 +189,6 @@
             </div>
         </div>
         <div class="homeNewsSlick">
-            <section>
-                <a href="news-item.php">
-                    <div class="fig"><img src="dist/img/homeNews1.png" alt="" title=""></div>
-                    <div class="classify">最新消息</div>
-                    <div class="title">享受大自然擁抱</div>
-                    <div class="description">
-                        在都市中擁抱自然，在繁華裡尋找寧靜。<br>
-                        Golden Park為您打造舒適宜居的綠意生活！
-                    </div>
-                </a>
-            </section>
             <section>
                 <a href="news-item.php">
                     <div class="fig"><img src="dist/img/homeNews2.png" alt="" title=""></div>
@@ -262,7 +261,7 @@
             <div class="section" style="background-image:url(dist/img/homeCase2.jpg)">
                 <div class="content">
                     <article>
-                        <div class="en">CASE</div>
+                        <div class="en">HOT CASE</div>
                         <div class="title"><span></span> 熱銷建案 <span></span></div>
                         <div class="caseNum">02</div>
                         <div class="name">皇郡二期</div>
@@ -293,8 +292,8 @@
             <div class="section" style="background-image:url(dist/img/homeCase3.jpg)">
                 <div class="content">
                     <article>
-                        <div class="en">CLASSIC</div>
-                        <div class="title"><span></span> 經典實績 <span></span></div>
+                        <div class="en">HOT CASE</div>
+                        <div class="title"><span></span> 熱銷建案 <span></span></div>
                         <div class="caseNum">03</div>
                         <div class="name">員林國寶Ⅲ</div>
                         <div class="describe">

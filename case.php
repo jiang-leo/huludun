@@ -4,9 +4,10 @@
 
     // 設定對應關係
     $titles = [
-        1 => '獻上熱銷',
-        2 => '欲推建案',
-        3 => '經典實績',
+        1 => '全部建案',
+        2 => '獻上熱銷',
+        3 => '欲推建案',
+        4 => '經典實績',
     ];
     $title = isset($titles[$id]) ? $titles[$id] : '未指定公司名稱';
 ?>
@@ -23,6 +24,7 @@
     </div> 
     <div class="main">
         <div class="container">
+            <div class="mobileHide"><span>全部建案</span> <i class="bi bi-caret-down-fill"></i></div>
             <nav>
                 <?php foreach ($titles as $key => $name): ?>
                     <a href="case.php?id=<?php echo $key; ?>"
@@ -71,13 +73,13 @@
                 </div>
             </div>
             <div class="pageRow">
-                <a href=""><img src="dist/img/pagePrev.svg" alt="" title=""></a>
+                <a href=""><i class="bi bi-arrow-left"></i></a>
                 <span>1</span>
                 <a href="" title="第2頁">2</a>
                 <a href="" title="第3頁">3</a>
                 <a href="" title="第4頁">4</a>
                 <a href="" title="第5頁">5</a>
-                <a href=""><img src="dist/img/pageNext.svg" alt="" title=""></a>
+                <a href=""><i class="bi bi-arrow-right"></i></a>
             </div>
         </div>
     </div>

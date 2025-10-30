@@ -55,4 +55,21 @@ $(document).ready(function () {
     // }  
     // lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
     // });
+
+    $(".mobileHide").click(function(){
+        $(this).hide();
+        $("nav").show();
+    });
+    const isCasePage = window.location.pathname.includes("case.php");
+    const keyName = isCasePage ? "selectedCaseName" : "selectedNewsName";
+    $("nav a").on("click", function() {
+        const text = $(this).text();
+        localStorage.setItem(keyName, text);
+    });
+    const savedText = localStorage.getItem(keyName);
+    if (savedText) {
+        $(".mobileHide span").text(savedText);
+    } else {
+        $(".mobileHide span").text(isCasePage ? "全部建案" : "全部新聞");
+    }
 });
